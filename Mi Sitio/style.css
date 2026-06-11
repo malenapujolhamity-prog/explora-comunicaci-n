@@ -1,0 +1,1966 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+}
+
+body {
+    background-color: #f7f7f5; 
+    color: #000000; 
+} 
+
+h2, h3, h4, #logo {
+    font-family: 'Lora', serif;
+    font-weight: 400; 
+    color: #000000;
+}
+
+/* ==========================================================================
+   2. BARRA DE NAVEGACIÓN SUPERIOR (Logo Izquierda, Menú Derecha)
+   ========================================================================== */
+.header-container {
+    width: 100%;
+    background-color: transparent; 
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08); 
+    padding: 15px 30px;
+}
+
+.header-container header {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+#logo {
+    font-family: 'Lora', serif;
+    font-size: 18px;
+    font-weight: 400; 
+    color: #000000;
+}
+
+#logo span {
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    font-weight: 800; 
+    margin-right: 4px; 
+    color: #000000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row; 
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    text-decoration: none;
+    color: #000000; 
+    font-size: 14px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: all 0.2s ease-in-out;
+}
+
+nav a:hover {
+    color: #000000;
+    background-color: #ffb3cd; 
+}
+/* ==========================================================================
+   3. HERO BANNER (Video 100% de ancho con títulos jerarquizados)
+   ========================================================================== */
+.hero-banner {
+    width: 100%;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 500px; 
+    overflow: hidden;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 900px;
+}
+
+.hero-content h2 {
+    font-family: 'Lora', serif;
+    font-size: 54px;
+    font-weight: 400;
+    color: #ffffff !important; 
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.6);
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    display: block; 
+    font-size: 24px;
+    font-weight: 600; 
+    color: #f27405 !important; 
+    margin-top: 12px;
+    text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.8);
+}
+
+.hero-lead {
+    font-size: 18px;
+    color: #f8fafc !important;
+    line-height: 1.6;
+    margin-top: 20px;
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.8);
+}
+
+figcaption {
+    font-size: 12px;
+    font-style: italic;
+    color: #94a3b8;
+    text-align: right;
+    padding: 8px 30px 0 0;
+}
+
+figcaption a {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+/* ==========================================================================
+   4. CONTENEDOR PRINCIPAL FIJO (Para el contenido de abajo)
+   ========================================================================== */
+#wrap-main {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 30px 40px 30px;
+}
+
+h2 {
+    color: #0f172a;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #334155;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #e2e8f0;
+    margin: 40px 0;
+}
+
+/* ==========================================================================
+   5. SECCIÓN DE EXPLORACIÓN (Las 3 Tarjetas con Íconos)
+   ========================================================================== */
+.exploracion-seccion {
+    padding: 20px 0;
+}
+
+.exploracion-seccion h2 {
+    font-family: 'Lora', serif;
+    font-size: 28px;
+    font-weight: 400; 
+    margin-bottom: 35px;
+}
+
+.tarjetas-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.tarjeta {
+    flex: 1;
+    background-color: #ffffff; 
+    border: 1px solid #000000; 
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02); 
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.icono-tarjeta {
+    font-size: 45px;
+    color: #a37a3e; 
+    margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+    font-family: 'Lora', serif;
+    font-size: 18px;
+    font-weight: 400; 
+    color: #000000;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    min-height: 50px;
+}
+
+.tarjeta p {
+    font-size: 14px;
+    color: #333333; 
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.boton-tarjeta {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #000000; 
+    color: #ffffff;            
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 24px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.boton-tarjeta:hover {
+    background-color: #e16100; 
+    color: #ffffff;
+    transform: translateY(-2px); 
+}
+
+/* ==========================================================================
+   6. SECCIÓN DEL BLOG (Grilla de 4 Columnas con soporte para Imágenes y Mapa)
+   ========================================================================== */
+.blog-seccion {
+    padding: 20px 0;
+}
+
+.blog-seccion h2 {
+    font-family: 'Lora', serif;
+    font-size: 26px;
+    font-weight: 400; 
+    margin-bottom: 35px;
+}
+
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+}
+
+.tarjeta-blog {
+    background-color: #ffffff; 
+    border: 1px solid #000000; 
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.imagen-blog-container {
+    width: 100%;
+    height: 160px; 
+    overflow: hidden;
+    background-color: #e2e8f0;
+}
+
+.imagen-blog-container img,
+.imagen-blog-container iframe {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
+}
+
+.foto-angelina {
+    object-position: center top;
+}
+
+.contenido-blog {
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.contenido-blog h4 {
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    font-weight: 400; 
+    color: #000000;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    text-align: center;
+    min-height: 75px;
+}
+
+.boton-leer {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #000000; 
+    color: #ffffff;            
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 24px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.boton-leer:hover {
+    background-color: #e16100; 
+    color: #ffffff;
+    transform: translateY(-2px); 
+}
+
+/* ==========================================================================
+   7. PIE DE PÁGINA (Estilo Identidad Malena - Fondo Rosa)
+   ========================================================================== */
+.sitio-footer {
+    width: 100%; 
+    background-color: #ffb3cd; 
+    margin-top: 80px;
+    padding: 60px 0 30px 0;
+    border-top: 1px solid #000000;
+    
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    width: 100vw;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto 40px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 0 30px;
+}
+
+.footer-columna {
+    flex: 1;
+}
+
+.footer-columna h3 {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.footer-columna h4 {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #000000;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.footer-columna p, 
+.footer-columna li {
+    font-size: 14px;
+    color: #000000;
+    line-height: 1.7;
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.footer-tagline {
+    font-style: italic;
+    font-weight: 500;
+}
+
+.proyecto-badg {
+    display: inline-block;
+    background-color: #f27405; 
+    color: #000000;            
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 4px;
+    margin-top: 12px;
+    letter-spacing: 0.5px;
+}
+
+.footer-mail {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 15px;
+}
+
+.icono-mail {
+    font-size: 18px;
+    color: #000000;
+}
+
+.footer-mail a {
+    color: #000000;
+    text-decoration: underline;
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+.footer-mail a:hover {
+    color: #e16100; 
+}
+
+.footer-inferior {
+    text-align: center;
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+    padding: 0 30px;
+}
+
+.footer-inferior hr {
+    border: 0;
+    height: 1px;
+    background-color: rgba(0, 0, 0, 0.15); 
+    margin-bottom: 20px;
+}
+
+.footer-inferior p {
+    font-size: 12px;
+    color: #000000;
+    font-weight: 500;
+}
+
+/* ==========================================================================
+   8. MEDIA QUERY (Diseño adaptado para Celulares)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+    .header-container {
+        padding: 15px;
+    }
+    
+    .header-container header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 6px;
+        width: 100%;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        background-color: #f1f5f9;
+    }
+
+    .video-container {
+        height: 420px;
+    }
+
+    .hero-content h2 {
+        font-size: 32px; 
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+        margin-top: 6px;
+    }
+
+    .hero-lead {
+        font-size: 14px;
+    }
+
+    #wrap-main {
+        padding: 0 15px 20px 15px;
+    }
+
+    .tarjetas-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .tarjeta {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    .blog-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    
+    .footer-container {
+        flex-direction: column !important;
+        gap: 35px;
+        text-align: center !important;
+    }
+
+    .footer-mail {
+        justify-content: center !important;
+    }
+} 
+
+/* ==========================================================================
+   9. PÁGINA INTERNA: EXPLORAR ÁREAS (Estilos Definitivos Liberados)
+   ========================================================================== */
+
+.cuerpo-internas {
+    background-color: #f7f7f5 !important;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor-paginas-internas {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.introduccion-interna {
+    text-align: center;
+    padding: 80px 0 50px 0;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.introduccion-interna h1 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #e16100 !important;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.introduccion-interna h2 {
+    font-family: 'Lora', serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: #000000;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.introduccion-interna p {
+    font-size: 16px;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+.seccion-area-detalle {
+    background-color: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 12px;
+    padding: 40px;
+    margin-bottom: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.seccion-area-detalle h3 {
+    font-family: 'Lora', serif;
+    font-size: 26px;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding-bottom: 15px;
+}
+
+.grid-area-contenido {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    align-items: start;
+}
+
+.contenedor-foto-area {
+    flex: 0 0 340px !important;
+    width: 340px !important;
+    max-width: 340px !important;
+    margin: 0 !important;
+}
+
+.contenedor-foto-area img {
+    width: 100% !important;
+    max-width: 340px !important;
+    height: 220px !important; 
+    object-fit: cover !important;
+    border-radius: 6px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.seccion-area-detalle figcaption {
+    font-size: 11px;
+    color: #6b7280;
+    margin-top: 8px;
+    text-align: left;
+}
+
+.texto-area-detalle {
+    flex: 1;
+}
+
+.texto-area-detalle p {
+    font-size: 15px;
+    color: #1f2937;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.texto-area-detalle ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.texto-area-detalle li {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.texto-area-detalle li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: #e16100;
+    font-weight: bold;
+}
+#logo {
+    font-family: 'Lora', serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #000000; 
+}
+
+/* ==========================================================================
+   10. RESPONSIVE DESIGN INTERNAS (Para celulares)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+    .introduccion-interna h2 {
+        font-size: 30px;
+    }
+    
+    .grid-area-contenido {
+        flex-direction: column;
+        gap: 25px;
+    }
+    
+    .seccion-area-detalle {
+        padding: 25px;
+    }
+    
+    .contenedor-foto-area {
+        flex: 1 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    .contenedor-foto-area img {
+        max-width: 100% !important;
+        height: 200px !important;
+    }
+}
+/* ==========================================================================
+   11. ENLACES A UNIVERSIDADES 
+   ========================================================================== */
+.texto-area-detalle small {
+    display: inline-block;
+    font-size: 13px;
+    color: #6b7280;
+    margin-top: 6px;
+}
+
+.texto-area-detalle small a {
+    color: #e16100; 
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.texto-area-detalle small a:hover {
+    text-decoration: underline; 
+}
+/* ==========================================================================
+   12. PÁGINA INTERNA: EXPLORAR CARRERAS (Modo Acordeón Interactivo)
+   ========================================================================== */
+.contenedor-carreras {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.introduccion-carreras {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.introduccion-carreras h1 {
+    font-family: 'Lora', serif !important;
+    font-size: 46px !important; 
+    font-weight: normal !important; 
+    color: #111111 !important;
+    margin-bottom: 12px;
+    line-height: 1.2;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.introduccion-carreras h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #e16100 !important; 
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.universidad-tarjeta {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.universidad-tarjeta h2 {
+    font-family: 'Lora', serif !important;
+    font-size: 24px !important;
+    color: #111111 !important;
+    font-weight: normal !important; 
+    margin-bottom: 20px;
+    border-left: 4px solid #ffb3cd !important; 
+    padding-left: 15px !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==========================================================================
+   NUEVOS ESTILOS: Comportamiento de Acordeón para las Carreras (h3)
+   ========================================================================== */
+
+.carrera-item {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 10px 0;
+}
+.carrera-item:last-of-type {
+    border-bottom: none; 
+}
+
+.carrera-item h3.titulo-acordeon {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    color: #000000 !important;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 15px 0;
+    transition: color 0.2s ease;
+}
+
+.carrera-item h3.titulo-acordeon:hover {
+    color: #e16100 !important;
+}
+
+.carrera-item h3.titulo-acordeon::after {
+    content: '➔';
+    font-size: 14px;
+    color: #ffb3cd; 
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), color 0.3s ease;
+}
+
+.carrera-item h3.titulo-acordeon:hover::after {
+    color: #e16100; 
+}
+
+.carrera-detalles {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), padding 0.35s ease;
+}
+
+.carrera-item.activa .carrera-detalles {
+    max-height: 1200px; 
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.carrera-item.activa h3.titulo-acordeon::after {
+    transform: rotate(90deg);
+    color: #e16100;
+}
+
+/* ==========================================================================
+   ESTILOS DE CONTENIDO INTERNO (Se muestran al abrirse)
+   ========================================================================== */
+
+.carrera-descripcion {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4b5563;
+    font-style: italic; 
+    margin-bottom: 22px;
+    margin-top: 5px;
+}
+
+.carrera-meta-datos {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0 25px 0;
+    flex-wrap: wrap;
+}
+
+.meta-pastilla {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+    background-color: #f9f9f7; 
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 8px 18px;
+    border-radius: 20px;
+}
+
+.meta-pastilla strong {
+    font-weight: 600;
+    color: #000000;
+}
+
+.carrera-detalles h4 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #000000;
+    letter-spacing: 0.3px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.carrera-detalles ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.carrera-detalles li {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #374151;
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 8px;
+}
+
+.carrera-detalles li::before {
+    content: "•";
+    color: #ffb3cd; 
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* ==========================================================================
+   BOTONES OFICIALES DE UNIVERSIDAD (Centrados e Interactivos)
+   ========================================================================== */
+.link-universidad {
+    margin-top: 35px;
+    margin-bottom: 10px;
+    text-align: center; 
+}
+
+.link-universidad a {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #000000; 
+    color: #ffffff !important; 
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 30px; 
+    border: 2px solid #000000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease; 
+}
+
+.link-universidad a:hover {
+    background-color: #ffb3cd; 
+    border-color: #ffb3cd;     
+    color: #e16100 !important; 
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 15px rgba(225, 97, 0, 0.15); 
+}
+
+.imagen-campus {
+    margin: 0 0 30px 0;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.imagen-campus img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.imagen-campus:hover img {
+    transform: scale(1.02);
+}
+
+.imagen-campus figcaption {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 8px;
+    text-align: right;
+}
+.imagen-campus figcaption a {
+    color: #6b7280;
+    text-decoration: underline;
+}
+/* ==========================================================================
+   13. FOOTER GLOBAL: FONDO ROSA Y BOTÓN NARANJA
+   ========================================================================== */
+.sitio-footer {
+    background-color: #ffb3cd; 
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 60px 0 0 0;
+    margin-top: 60px;
+}
+
+.contenedor-footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-columna {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-marca {
+    font-family: 'Lora', serif;
+    font-size: 26px;
+    font-weight: normal;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.footer-descripcion {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #000000;
+    margin-bottom: 25px;
+}
+
+.boton-proyecto {
+    display: inline-block;
+    background-color: #e16100; 
+    color: #000000; 
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 18px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.footer-columna h4 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #000000;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.footer-info {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.footer-info strong {
+    font-weight: 700;
+}
+
+.email-footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.email-footer svg {
+    color: #000000;
+    flex-shrink: 0;
+}
+
+.email-footer a {
+    color: #000000;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.footer-inferior {
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    margin-top: 50px;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-inferior p {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.6); 
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .contenedor-footer {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .footer-columna {
+        text-align: left;
+    }
+}
+/* ==========================================================================
+   MODIFICACIÓN DEL FOOTER: Títulos Elegantes en Lora
+   ========================================================================== */
+footer h4, 
+footer .footer-seccion h4, 
+footer th { 
+    font-family: 'Lora', serif !important;
+    font-size: 14px !important; 
+    font-weight: normal !important; 
+    text-transform: uppercase; 
+    letter-spacing: 1.5px; 
+    color: #000000 !important; 
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+/* ==========================================================================
+   15. PÁGINA BLOG
+   ========================================================================== */
+
+.blog-hero{
+    text-align: center;
+    padding: 90px 0 0 0;
+    max-width: 850px;
+    margin: 0 auto 100px auto;
+}
+
+.blog-etiqueta{
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #e16100 !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.blog-hero h1{
+    font-family: 'Lora', serif;
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 1.15;
+    color: #111111;
+    margin-bottom: 25px;
+}
+
+.blog-hero p{
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+/* ==========================================================================
+   GRILLA DE ARTÍCULOS
+   ========================================================================== */
+
+.blog-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    margin-bottom: 60px;
+}
+
+/* ==========================================================================
+   TARJETAS
+   ========================================================================== */
+
+.tarjeta-blog{
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all .25s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.tarjeta-blog:hover{
+    transform: translateY(-5px);
+}
+
+/* ==========================================================================
+   IMAGEN / MAPA
+   ========================================================================== */
+
+.imagen-blog-container{
+    width:100%;
+    height:280px;
+    overflow:hidden;
+}
+
+.imagen-blog-container img,
+.imagen-blog-container iframe{
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.imagen-blog-container img{
+    object-fit: cover;
+}
+
+.foto-angelina{
+    object-fit: cover;
+    object-position: center 10%;
+}
+
+.imagen-blog-container iframe{
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   CONTENIDO
+   ========================================================================== */
+
+.contenido-blog{
+    padding: 25px;
+    text-align: center;
+}
+
+.contenido-blog h4{
+    font-family: 'Lora', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: #111111;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+/* ==========================================================================
+   BOTÓN
+   ========================================================================== */
+
+.boton-leer{
+    display: inline-block;
+    background: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all .2s ease;
+}
+
+.boton-leer:hover{
+    background: #e16100;
+}
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+
+@media screen and (max-width:768px){
+
+    .blog-hero{
+        padding: 60px 0 20px 0;
+        margin-bottom: 50px;
+    }
+
+    .blog-hero h1{
+        font-size: 36px;
+    }
+
+    .blog-container{
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+/* ==========================================================================
+   16. ARTÍCULO: TIPS PARA INGRESANTES
+   ========================================================================== */
+
+.articulo-contenido{
+    max-width:850px;
+    margin:0 auto;
+    padding-top:80px;
+    padding-left: 20px;  
+    padding-right: 20px; 
+}
+
+.articulo-categoria{
+    font-family:'Plus Jakarta Sans', sans-serif;
+    font-size:14px;
+    font-weight:600;
+    color:#e16100 !important;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-bottom:12px;
+}
+
+.articulo-contenido h1{
+    font-family:'Lora', serif;
+    font-size:52px;
+    font-weight:400;
+    line-height:1.15;
+    color:#111111;
+    margin-bottom:18px;
+}
+
+.articulo-autor{
+    font-size:15px;
+    color:#6b7280;
+    margin-bottom:35px;
+}
+
+.articulo-contenido figure{
+    margin:0 0 50px 0;
+}
+
+.articulo-contenido figure img{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+    border-radius:12px;
+    display:block;
+}
+
+.articulo-contenido figcaption{
+    text-align:right;
+    margin-top:10px;
+    font-size:12px;
+    color:#6b7280;
+}
+
+.articulo-contenido figcaption a{
+    color:#e16100;
+    text-decoration:none;
+}
+
+.articulo-contenido figcaption a:hover{
+    text-decoration:underline;
+}
+
+.articulo-intro{
+    border-left:4px solid #ffb3cd;
+    padding-left:28px;
+    margin-bottom:60px;
+}
+
+.articulo-intro p{
+    font-size:19px;
+    line-height:1.9;
+    color:#374151;
+}
+
+.tip-titulo{
+    font-family:'Lora', serif;
+    font-size:34px;
+    font-weight:400;
+    line-height:1.3;
+    color:#111111;
+    margin-top:70px;
+    margin-bottom:22px;
+}
+
+.articulo-contenido p{
+    font-size:18px;
+    line-height:1.95;
+    color:#374151;
+    margin-bottom:20px;
+}
+
+.frase-destacada{
+    font-family:'Lora', serif;
+    font-size:34px;
+    font-weight:400;
+    line-height:1.4;
+    text-align:center;
+    color:#111111;
+    max-width:650px;
+    margin:80px auto;
+    padding:40px 20px;
+    border-top:1px solid rgba(0,0,0,.08);
+    border-bottom:1px solid rgba(0,0,0,.08);
+}
+
+.explora-mas{
+    background:#ffffff;
+    border:1px solid rgba(0,0,0,.08);
+    border-radius:12px;
+    padding:40px;
+    margin-top:70px;
+    text-align:center;
+}
+
+.explora-mas h3{
+    font-family:'Lora', serif;
+    font-size:30px;
+    font-weight:400;
+    margin-bottom:15px;
+}
+
+.explora-mas p{
+    font-size:16px;
+    margin-bottom:25px;
+}
+
+.explora-mas a{
+    display:inline-block;
+    background:#000000;
+    color:#ffffff !important;
+    text-decoration:none;
+    padding:12px 28px;
+    border-radius:30px; 
+    border: 2px solid #000000;
+    font-size:13px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition:all .3s ease;
+}
+
+.explora-mas a:hover{
+    background:#ffb3cd; 
+    border-color:#ffb3cd;
+    color:#e16100 !important; 
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(225, 97, 0, 0.15);
+}
+
+@media screen and (max-width:768px){
+
+    .articulo-contenido{
+        padding-top:50px;
+        padding-left: 15px;  
+        padding-right: 15px; 
+    }
+
+    .articulo-contenido h1{
+        font-size:36px;
+    }
+    .tip-titulo{
+        font-size:28px;
+    }
+
+    .articulo-contenido p{
+        font-size:16px;
+    }
+
+    .articulo-intro p{
+        font-size:17px;
+    }
+
+    .frase-destacada{
+        font-size:28px;
+        padding:30px 15px;
+    }
+
+    .articulo-contenido figure img{
+        height:280px;
+    }
+
+    .explora-mas{
+        padding:30px 20px;
+    }
+}
+/* ==========================================================================
+   17. ARTÍCULO: EL MAPA DE LA COMUNICACIÓN (REGLAS DE FUENTES CORREGIDAS)
+   ========================================================================== */
+
+.articulo-contenido .articulo-categoria {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #e16100 !important; 
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+    text-align: left !important;
+}
+
+.articulo-contenido h1 {
+    font-family: 'Lora', serif !important;
+    font-size: 52px !important;
+    font-weight: 400 !important;
+    line-height: 1.15 !important;
+    color: #111111 !important;
+    margin-bottom: 15px !important;
+    text-align: left !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.articulo-contenido h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 24px !important;
+    font-weight: 500 !important;
+    color: #4b5563 !important;
+    line-height: 1.4 !important;
+    margin-bottom: 25px !important;
+    margin-top: 0 !important;
+    text-align: left !important;
+    border: none !important;
+    padding: 0 !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+}
+
+.articulo-contenido .articulo-autor {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 15px !important;
+    color: #6b7280 !important;
+    margin-bottom: 35px !important;
+    text-align: left !important;
+}
+
+.articulo-contenido .articulo-intro {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.articulo-contenido p {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 18px !important;
+    line-height: 1.95 !important;
+    color: #374151 !important;
+    margin-bottom: 22px !important;
+    text-align: left !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.articulo-contenido .tip-titulo {
+    font-family: 'Lora', serif !important;
+    font-size: 30px !important;
+    font-weight: 400 !important;
+    line-height: 1.3 !important;
+    color: #111111 !important;
+    margin-top: 50px !important;
+    margin-bottom: 20px !important;
+    text-align: left !important;
+    border-left: 4px solid #ffb3cd !important; 
+    padding-left: 18px !important;
+}
+
+.articulo-contenido h4 {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #e16100 !important;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 35px;
+    margin-bottom: 18px;
+    text-align: left !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.articulo-contenido ul {
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin-bottom: 35px !important;
+}
+
+.articulo-contenido li {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 17px !important;
+    line-height: 1.8 !important;
+    color: #374151 !important;
+    position: relative !important;
+    padding-left: 22px !important;
+    margin-bottom: 12px !important;
+    text-align: left !important;
+}
+
+.articulo-contenido li::before {
+    content: "•" !important;
+    color: #ffb3cd !important;
+    font-weight: bold !important;
+    font-size: 20px !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: -2px !important;
+}
+
+.articulo-contenido hr {
+    border: 0 !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
+    margin: 50px 0 !important;
+}
+
+/* ==========================================================================
+   TARJETA CONTENEDORA DEL MAPA INTERACTIVO
+   ========================================================================== */
+.mapa-contenedor {
+    background: #ffffff !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    border-radius: 16px !important;
+    padding: 40px !important;
+    margin-top: 70px !important;
+    margin-bottom: 60px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02) !important;
+}
+
+.mapa-contenedor h3 {
+    font-family: 'Lora', serif !important;
+    font-size: 26px !important;
+    font-weight: 400 !important;
+    color: #111111 !important;
+    text-align: center !important;
+    margin-top: 0 !important;
+    margin-bottom: 25px !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.mapa-contenedor iframe {
+    width: 100% !important;
+    height: 485px !important;
+    border: none !important;
+    border-radius: 12px !important;
+}
+
+.articulo-contenido .mapa-instrucciones {
+    text-align: center !important;
+    margin-top: 18px !important;
+    margin-bottom: 0 !important;
+}
+
+.articulo-contenido .mapa-instrucciones em {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 14px !important;
+    color: #6b7280 !important;
+    font-style: italic !important;
+}
+
+/* ==========================================================================
+   RESPONSIVE ESPECÍFICO
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+    .articulo-contenido h1 {
+        font-size: 36px !important;
+    }
+    .articulo-contenido h2 {
+        font-size: 20px !important;
+    }
+    .articulo-contenido .tip-titulo {
+        font-size: 24px !important;
+    }
+    .mapa-contenedor {
+        padding: 25px 20px !important;
+    }
+    .mapa-contenedor h3 {
+        font-size: 20px !important;
+    }
+    .mapa-contenedor iframe {
+        height: 340px !important;
+    }
+}
+/* ==========================================================================
+   18. ARTÍCULO: TESTIMONIO ANGELINA (REPRODUCTOR DE AUDIO Y AJUSTES)
+   ========================================================================== */
+
+.audio-contenedor {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 14px;
+    padding: 30px;
+    margin-top: 35px;
+    margin-bottom: 45px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.01);
+}
+
+.audio-contenedor audio {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+    display: block;
+}
+
+.audio-caption {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 14px !important;
+    color: #6b7280 !important;
+    margin-top: 15px !important;
+    margin-bottom: 0 !important;
+    text-align: center !important;
+}
+
+@media screen and (max-width: 768px) {
+    .audio-contenedor {
+        padding: 20px 15px;
+    }
+    .audio-caption {
+        font-size: 13px !important;
+    }
+}
+/* ==========================================================================
+   19. CONTROL DE IMÁGENES AUTOMÁTICAS (SOLUCIÓN EMBAJADORA PARA ANGELINA)
+   ========================================================================== */
+
+.articulo-contenido .foto-articulo img {
+    width: 100% !important;
+    height: 480px !important;
+    object-fit: cover !important;
+    object-position: center center !important; 
+    border-radius: 16px !important;
+}
+
+.imagen-blog-container {
+    width: 100%;
+    height: 200px; 
+    overflow: hidden; 
+    position: relative;
+}
+
+.imagen-blog-container img:not(.foto-angelina) {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+}
+
+.imagen-blog-container .foto-angelina {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 50% !important; 
+}
+
+.imagen-blog-container iframe {
+    width: 100% !important;
+    height: 100% !important;
+    border: 0 !important;
+}
+/* ==========================================================================
+   20. REGLAS EXCLUSIVAS PARA PÁGINAS DE ARTÍCULOS INTERNOS
+   ========================================================================== */
+
+.articulo-contenido {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #2D3748;
+    line-height: 1.7;
+}
+
+.articulo-categoria {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #E28743; 
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.articulo-autor {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.85rem; 
+    color: #718096; 
+    font-style: normal; 
+    margin-top: 12px;
+    margin-bottom: 24px;
+    letter-spacing: 0.2px;
+}
+
+.articulo-contenido h3 {
+    font-family: 'Lora', serif;
+    font-size: 1.8rem; 
+    font-weight: 400; 
+    color: #1A202C; 
+    text-align: left; 
+    
+    border-left: 3px solid #F48FB1; 
+    padding-left: 15px; 
+    
+    margin-top: 40px; 
+    margin-bottom: 16px;
+    line-height: 1.3;
+}
+
+.articulo-contenido ul {
+    margin-bottom: 28px;
+    padding-left: 20px;
+    list-style: none !important;
+}
+
+.articulo-contenido ul li {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    color: #2D3748;
+    position: relative;
+    padding-left: 15px;
+}
+
+.articulo-contenido ul li::before {
+    content: "•"; 
+    color: #718096; 
+    font-weight: bold;
+    display: inline-block;
+    width: 15px;
+    margin-left: -15px;
+}
+/* ==========================================================================
+   21. SECCIÓN DE CONTACTO Y DISEÑO DE TARJETA CON FOTO HORIZONTAL
+   ========================================================================== */
+
+.contacto-layout {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.contacto-bio {
+    flex: 1.2;
+    color: #2D3748;
+    line-height: 1.7;
+}
+
+.contacto-titulo {
+    font-family: 'Lora', serif;
+    font-size: 3.2rem; 
+    color: #1A202C;
+    margin-bottom: 24px;
+    font-weight: 400; 
+    line-height: 1.15;
+    text-align: left;
+}
+
+.contacto-bio p {
+    margin-bottom: 18px;
+    font-size: 1.05rem;
+}
+
+.contacto-tarjeta {
+    flex: 0.8;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    overflow: hidden; 
+}
+
+.tarjeta-encabezado-foto {
+    background: #F7FAFC;
+    border-bottom: 1px solid #E2E8F0;
+    overflow: hidden;
+}
+
+.foto-autora-perfil {
+    width: 100%;
+    height: 240px; 
+    object-fit: cover; 
+    object-position: center 30%; 
+    display: block;
+}
+
+.tarjeta-titulos {
+    padding: 20px;
+    text-align: center;
+}
+
+.tarjeta-titulos h3 {
+    font-family: 'Lora', serif;
+    font-size: 1.4rem;
+    color: #1A202C;
+    margin-bottom: 5px;
+    font-weight: 400; 
+}
+
+.sub-tarjeta {
+    font-size: 0.85rem;
+    color: #718096;
+}
+
+.tarjeta-cuerpo {
+    padding: 25px 20px;
+}
+
+.dato-linea {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #4A5568;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.dato-linea span {
+    color: #718096;
+}
+
+.tarjeta-divisor {
+    border: 0;
+    height: 1px;
+    background: #E2E8F0;
+    margin: 20px 0;
+}
+
+.contacto-enlace-bloque {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #2D3748;
+    background: #F8FAFC;
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+}
+
+.contacto-enlace-bloque span {
+    color: #718096;
+    font-size: 1.4rem;
+    transition: color 0.25s ease;
+}
+
+.enlace-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.enlace-texto span {
+    font-size: 0.75rem;
+    color: #A0AEC0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.enlace-texto strong {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.contacto-enlace-bloque:hover {
+    background: #FFF5F7; 
+    border-color: #F48FB1;
+    transform: translateY(-2px); 
+}
+
+.contacto-enlace-bloque:hover span {
+    color: #F48FB1; 
+}
+
+@media (max-width: 768px) {
+    .contacto-layout {
+        flex-direction: column;
+        gap: 40px;
+        margin: 30px auto;
+    }
+    .contacto-tarjeta {
+        width: 100%;
+    }
+}
